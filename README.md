@@ -195,5 +195,3 @@ new library for bale/
 
 این پروژه تحت مجوز معتبر **MIT License** به صورت متن‌باز منتشر شده است.
 
-> **منشأ پروژه:** `xyz-bale` یک fork مجاز (بر اساس مجوز MIT) از پروژه [`balenova`](https://github.com/iliasync/balenova) است. فایل `LICENSE` و نوتیس کپی‌رایت اصلی بدون تغییر حفظ شده‌اند، همان‌طور که MIT الزام می‌کند.
-> **Project origin:** `xyz-bale` is an MIT-licensed fork of [`balenova`](https://github.com/iliasync/balenova). The original `LICENSE` and copyright notice are kept intact, as required by the MIT license.
