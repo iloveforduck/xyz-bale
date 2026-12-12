@@ -1,8 +1,8 @@
 site_name: XyzBale
 site_description: مستندات کتابخانهٔ غیررسمی حساب بله برای Python
-site_url: https://YOURUSER.github.io/xyz-bale/
-repo_url: https://github.com/YOURUSER/xyz-bale
-repo_name: YOURUSER/xyz-bale
+site_url: https://iloveforduck.github.io/xyz-bale/
+repo_url: https://github.com/iloveforduck/xyz-bale
+repo_name: iloveforduck/xyz-bale
 docs_dir: docs
 
 theme:
