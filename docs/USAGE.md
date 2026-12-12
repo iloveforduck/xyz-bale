@@ -100,6 +100,6 @@ payload = model_to_dict({"message": message, "groups": groups})
 
 پوشهٔ `sessions` را در GitHub قرار ندهید.
 
-مخزن پروژه: [github.com/YOURUSER/xyz-bale](https://github.com/YOURUSER/xyz-bale)
+مخزن پروژه: [github.com/iloveforduck/xyz-bale](https://github.com/iloveforduck/xyz-bale)
 
 صفحهٔ نصب: [pypi.org/project/xyz-bale](https://pypi.org/project/xyz-bale/)
