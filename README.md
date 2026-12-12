@@ -11,7 +11,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 📚 **وب‌سایت مستندات آنلاین و راهنمای کامل:**  
-👉 **[https://YOURUSER.github.io/xyz-bale/](https://YOURUSER.github.io/xyz-bale/)**
+👉 **[https://iloveforduck.github.io/xyz-bale/](https://iloveforduck.github.io/xyz-bale/)**
 
 ---
 
