@@ -35,6 +35,11 @@
 ```bash
 pip install xyz-bale
 ```
+##  📦 نصب ویس کیت
+
+```bash
+pip install xyz-bale "voice"
+```
 
 یا نصب آخرین نسخه مستقیم از سورس مخزن:
 ```bash
