@@ -8,16 +8,16 @@
 
 *Next-Generation High-Performance Async Python Framework for Bale Messenger & SuperApp*
 
-[![PyPI version](https://img.shields.io/badge/pypi-v0.5.0-0088cc.svg?logo=pypi&logoColor=white)](https://pypi.org/project/xyzbale/)
-[![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-0088cc.svg)](https://iloveforduck.github.io/xyzbale/)
+[![PyPI version](https://img.shields.io/badge/pypi-v0.5.0-0088cc.svg?logo=pypi&logoColor=white)](https://pypi.org/project/xyz-bale/)
+[![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-0088cc.svg)](https://iloveforduck.github.io/xyz-bale/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg?logo=python&logoColor=white)](https://www.python.org/downloads/)
-[![Syntax](https://img.shields.io/badge/syntax-Telethon%20%26%20Pyrogram-blueviolet.svg)](https://github.com/iloveforduck/xyzbale)
-[![Zero RPC](https://img.shields.io/badge/API-Zero--RPC%20Pure%20Python-success.svg)](https://github.com/iloveforduck/xyzbale)
+[![Syntax](https://img.shields.io/badge/syntax-Telethon%20%26%20Pyrogram-blueviolet.svg)](https://github.com/iloveforduck/xyz-bale)
+[![Zero RPC](https://img.shields.io/badge/API-Zero--RPC%20Pure%20Python-success.svg)](https://github.com/iloveforduck/xyz-bale)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 **📚 وب‌سایت مستندات آنلاین و راهنمای کامل:**
 
-👉 [https://iloveforduck.github.io/xyzbale/](https://iloveforduck.github.io/xyzbale/)
+👉 [https://iloveforduck.github.io/xyz-bale/](https://iloveforduck.github.io/xyz-bale/)
 
 </div>
 
