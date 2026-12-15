@@ -4,14 +4,14 @@
 > *Next-Generation High-Performance Async Python Framework for Bale Messenger & SuperApp*
 
 [![PyPI version](https://img.shields.io/badge/pypi-v0.5.0-0088cc.svg?logo=pypi&logoColor=white)](https://pypi.org/project/xyzbale/)
-[![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-0088cc.svg)](https://YOURUSER.github.io/xyzbale/)
+[![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-0088cc.svg)](https://iloveforduck.github.io/xyzbale/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg?logo=python&logoColor=white)](https://www.python.org/downloads/)
-[![Syntax](https://img.shields.io/badge/syntax-Telethon%20%26%20Pyrogram-blueviolet.svg)](https://github.com/YOURUSER/xyzbale)
-[![Zero RPC](https://img.shields.io/badge/API-Zero--RPC%20Pure%20Python-success.svg)](https://github.com/YOURUSER/xyzbale)
+[![Syntax](https://img.shields.io/badge/syntax-Telethon%20%26%20Pyrogram-blueviolet.svg)](https://github.com/iloveforduck/xyzbale)
+[![Zero RPC](https://img.shields.io/badge/API-Zero--RPC%20Pure%20Python-success.svg)](https://github.com/iloveforduck/xyzbale)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 📚 **وب‌سایت مستندات آنلاین و راهنمای کامل:**  
-👉 **[https://YOURUSER.github.io/xyzbale/](https://YOURUSER.github.io/xyzbale/)**
+👉 **[https://iloveforduck.github.io/xyzbale/](https://iloveforduck.github.io/xyzbale/)**
 
 ---
 
@@ -224,5 +224,3 @@ bot.run()
 
 این پروژه تحت مجوز معتبر **MIT License** به صورت متن‌باز منتشر شده است.
 
-> **منشأ پروژه:** `xyzbale` ترکیبی از دو پروژه‌ی متن‌باز MIT است: [`balenova`](https://github.com/iliasync/balenova) (موتور سوپراپ) و [`Balethon`](https://github.com/Balethon/Balethon) (موتور Bot API رسمی). هر دو نوتیس کپی‌رایت اصلی در فایل `NOTICE.md` حفظ شده‌اند، همان‌طور که MIT الزام می‌کند.
-> **Project origin:** `xyzbale` combines two MIT-licensed open-source projects: [`balenova`](https://github.com/iliasync/balenova) (the superapp engine) and [`Balethon`](https://github.com/Balethon/Balethon) (the official Bot API engine). Both original copyright notices are preserved in `NOTICE.md`, as required by the MIT license.
