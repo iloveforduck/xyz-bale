@@ -9,7 +9,7 @@ Many advanced bots (registration flows, shops, polls, support bots) need to coll
 Define conversation steps with the `StatesGroup` class and `State` objects:
 
 ```python
-from xyz_bale_core.fsm import StatesGroup, State
+from xyzbale_core.fsm import StatesGroup, State
 
 class RegistrationForm(StatesGroup):
     waiting_for_name = State()
@@ -24,8 +24,8 @@ class RegistrationForm(StatesGroup):
 In this scenario, the bot enters the first step on `/register`, saves the user's data at each step, and moves to the next one:
 
 ```python
-from xyz_bale_core import Client, events, filters
-from xyz_bale_core.fsm import StatesGroup, State, FSMContext
+from xyzbale_core import Client, events, filters
+from xyzbale_core.fsm import StatesGroup, State, FSMContext
 
 app = Client.from_firefox()
 

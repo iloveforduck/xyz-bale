@@ -9,8 +9,8 @@ from urllib.parse import urlencode
 
 import pytest
 
-from xyz_bale_core import Client
-from xyz_bale_core.rtc import (
+from xyzbale_core import Client
+from xyzbale_core.rtc import (
     CallRtcConnection,
     call_rtc_connection_from_group_call,
     decode_livekit_join_request,

@@ -3,9 +3,9 @@ requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
 [project]
-name = "xyz-bale"
-version = "0.5.0"
-description = "A friendly Python client for Bale accounts"
+name = "xyzbale"
+version = "0.6.0"
+description = "A friendly Python client for Bale accounts: official Bot API + full superapp userbot engine in one package"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
@@ -38,19 +38,20 @@ dev = [
   "types-protobuf>=6.30",
 ]
 voice = ["livekit>=1.1,<2"]
+botapi-userbots = ["httpx[http2]"]
 docs = [
   "mkdocs-material>=9.6,<10",
   "mkdocstrings[python]>=0.29,<1",
 ]
 
 [project.urls]
-Homepage = "https://github.com/YOURUSER/xyz-bale"
-Documentation = "https://YOURUSER.github.io/xyz-bale/"
-Repository = "https://github.com/YOURUSER/xyz-bale"
-Issues = "https://github.com/YOURUSER/xyz-bale/issues"
+Homepage = "https://github.com/iloveforduck/xyz-bale"
+Documentation = "https://iloveforduck.github.io/xyz-bale/"
+Repository = "https://github.com/iloveforduck/xyz-bale"
+Issues = "https://github.com/iloveforduck/xyz-bale/issues"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/xyz_bale_core", "src/xyz_bale"]
+packages = ["src/xyzbale_core", "src/xyzbale_botapi", "src/xyzbale"]
 
 [tool.pytest.ini_options]
 addopts = "-ra --strict-markers --strict-config"
@@ -62,10 +63,11 @@ pythonpath = ["."]
 line-length = 88
 target-version = "py310"
 extend-exclude = [
-  "src/xyz_bale_core/proto/*_pb2.py",
-  "src/xyz_bale_core/services.py",
-  "src/xyz_bale_core/methods.py",
-  "src/xyz_bale_core/extended_methods.py",
+  "src/xyzbale_core/proto/*_pb2.py",
+  "src/xyzbale_core/services.py",
+  "src/xyzbale_core/methods.py",
+  "src/xyzbale_core/extended_methods.py",
+  "src/xyzbale_botapi/proto/**/*_pb2*.py",
 ]
 
 [tool.ruff.lint]
@@ -78,5 +80,10 @@ select = ["E", "F", "I", "UP", "B", "ASYNC", "SIM", "RUF"]
 [tool.mypy]
 python_version = "3.10"
 strict = true
-packages = ["xyz_bale_core", "xyz_bale"]
-exclude = ["src/xyz_bale_core/proto/.*_pb2\\.py", "src/xyz_bale_core/services.py", "src/xyz_bale_core/methods.py"]
+packages = ["xyzbale_core", "xyzbale_botapi", "xyzbale"]
+exclude = [
+  "src/xyzbale_core/proto/.*_pb2\\.py",
+  "src/xyzbale_core/services.py",
+  "src/xyzbale_core/methods.py",
+  "src/xyzbale_botapi/proto/.*_pb2.*\\.py",
+]

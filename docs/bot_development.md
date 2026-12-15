@@ -100,7 +100,7 @@
 
 #### کدهای نمونه Telethon Style
 ```python
-from xyz_bale_core import Client, events
+from xyzbale_core import Client, events
 
 client = Client.from_firefox()
 
@@ -151,8 +151,8 @@ client.run()
 
 #### کدهای نمونه Pyrogram Style
 ```python
-from xyz_bale_core import Client, filters
-from xyz_bale_core.types import Message
+from xyzbale_core import Client, filters
+from xyzbale_core.types import Message
 
 client = Client("pyrogram_bot")
 

@@ -233,7 +233,7 @@ Configures member permissions inside a group.
 ## `InlineKeyboardMarkup`
 An inline keyboard placed under a message:
 ```python
-from xyz_bale_core.types import InlineKeyboardMarkup, InlineKeyboardButton
+from xyzbale_core.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 markup = InlineKeyboardMarkup([
     [InlineKeyboardButton(text="Open website 🌐", url="https://ble.ir")],
@@ -246,7 +246,7 @@ markup = InlineKeyboardMarkup([
 ## `ReplyKeyboardMarkup`
 A custom keyboard that replaces the phone's own keyboard at the bottom of the screen:
 ```python
-from xyz_bale_core.types import ReplyKeyboardMarkup, KeyboardButton
+from xyzbale_core.types import ReplyKeyboardMarkup, KeyboardButton
 
 menu = ReplyKeyboardMarkup(
     keyboard=[

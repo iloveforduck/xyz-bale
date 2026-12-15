@@ -4,7 +4,7 @@ import ast
 import re
 from pathlib import Path
 
-from xyz_bale_core.proto import decode_message, encode_message
+from xyzbale_core.proto import decode_message, encode_message
 
 
 def test_codec_preserves_bytes_int64_and_nested_messages() -> None:
@@ -205,7 +205,7 @@ def test_current_web_user_profile_contact_and_privacy_shapes_round_trip() -> Non
 
 
 def test_every_protobuf_type_referenced_by_runtime_code_exists() -> None:
-    source_root = Path(__file__).parents[1] / "src" / "xyz_bale_core"
+    source_root = Path(__file__).parents[1] / "src" / "xyzbale_core"
     type_names: set[str] = set()
     for path in source_root.rglob("*.py"):
         if path.name.endswith("_pb2.py"):

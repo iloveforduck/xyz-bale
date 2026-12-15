@@ -9,7 +9,7 @@
 برای تعریف مراحل گفت‌وگو، از کلاس `StatesGroup` و اشیای `State` استفاده می‌شود:
 
 ```python
-from xyz_bale_core.fsm import StatesGroup, State
+from xyzbale_core.fsm import StatesGroup, State
 
 class RegistrationForm(StatesGroup):
     waiting_for_name = State()
@@ -24,8 +24,8 @@ class RegistrationForm(StatesGroup):
 در این سناریو، ربات با دریافت دستور `/register` وارد اولین مرحله شده و در هر گام داده کاربر را ذخیره کرده و به گام بعدی می‌رود:
 
 ```python
-from xyz_bale_core import Client, events, filters
-from xyz_bale_core.fsm import StatesGroup, State, FSMContext
+from xyzbale_core import Client, events, filters
+from xyzbale_core.fsm import StatesGroup, State, FSMContext
 
 app = Client.from_firefox()
 

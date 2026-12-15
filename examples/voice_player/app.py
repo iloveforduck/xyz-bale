@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from xyz_bale import Client, events, filters
+from xyzbale import Client, events, filters
 
 from .player import VoicePlayer
 

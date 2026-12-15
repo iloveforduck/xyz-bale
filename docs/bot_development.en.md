@@ -100,7 +100,7 @@ Fires on typing / voice-recording status in a chat.
 
 #### Telethon-style example
 ```python
-from xyz_bale_core import Client, events
+from xyzbale_core import Client, events
 
 client = Client.from_firefox()
 
@@ -151,8 +151,8 @@ If you prefer separate decorators and bitwise combinators (`&`, `|`, `~`):
 
 #### Pyrogram-style example
 ```python
-from xyz_bale_core import Client, filters
-from xyz_bale_core.types import Message
+from xyzbale_core import Client, filters
+from xyzbale_core.types import Message
 
 client = Client("pyrogram_bot")
 

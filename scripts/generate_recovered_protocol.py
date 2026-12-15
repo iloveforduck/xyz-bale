@@ -6,7 +6,7 @@ import json
 import re
 from pathlib import Path
 
-from xyz_bale_core.methods import METHODS
+from xyzbale_core.methods import METHODS
 
 ROOT = Path(__file__).resolve().parents[1]
 AUDIT = ROOT / "protocol" / "official-web-5.5.1.json"
@@ -80,7 +80,7 @@ def generate() -> None:
         "",
         "from typing import Any",
         "",
-        "from xyz_bale_core.proto import recovered_pb2 as _pb",
+        "from xyzbale_core.proto import recovered_pb2 as _pb",
         "",
         "pb: Any = _pb",
         "",

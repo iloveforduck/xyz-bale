@@ -10,10 +10,10 @@ You need Python **3.10 or later**.
 
 ```bash
 # install with pip
-pip install xyz-bale
+pip install xyzbale
 
 # or with uv (much faster)
-uv pip install xyz-bale
+uv pip install xyzbale
 ```
 
 ---
@@ -27,7 +27,7 @@ Give any session name you like. If no prior session exists, the library asks for
 
 ```python
 import asyncio
-from xyz_bale_core import Client
+from xyzbale_core import Client
 
 async def main():
     async with Client("my_account") as client:
@@ -44,7 +44,7 @@ If you're already logged into the Bale web app (`web.bale.ai`) in Firefox on thi
 
 ```python
 import asyncio
-from xyz_bale_core import Client
+from xyzbale_core import Client
 
 async def main():
     # extracts the session directly and automatically from your Firefox cookies
@@ -61,7 +61,7 @@ asyncio.run(main())
 If you already have a Bale access token (`access_token`) or a saved session string:
 
 ```python
-from xyz_bale_core import Client
+from xyzbale_core import Client
 
 # connect via a web JWT access token
 client = Client.from_jwt("YOUR_JWT_ACCESS_TOKEN", user_id=2065995342)
@@ -88,7 +88,7 @@ async with Client("my_bot") as client:
 For bots that need to listen for events and updates continuously, 24/7:
 
 ```python
-from xyz_bale_core import Client, events
+from xyzbale_core import Client, events
 
 client = Client("bot_session")
 

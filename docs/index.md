@@ -1,4 +1,4 @@
-# ⚡ XyzBale (ایکس‌وای‌زد-بله)
+# ⚡ XyzBale (ایکس‌وای‌زد بله)
 
 <div class="hero-card">
   <div class="hero-title">XyzBale Documentation</div>
@@ -16,6 +16,9 @@
 </div>
 
 ---
+
+!!! info "دو موتور در یک پکیج (از نسخه‌ی ۰.۶.۰)"
+    این مستندات روی **موتور سوپراپ** (`Client`) تمرکز داره — همونی که زیرش رو ۶۹۰+ متد پروتکل، کیف‌پول، بانکداری و تماس صوتی/تصویری هست. اگه دنبال ساخت یه **بات رسمی بله** با توکن BotFather هستی، به‌جاش از `BotApiClient` استفاده کن؛ مستنداتش رو در [موتور Bot API رسمی](bot_api.md) ببین.
 
 ## 🌟 ویژگی‌های برجسته
 
@@ -59,7 +62,7 @@
 === "سبک تلتون (Telethon Style)"
 
     ```python
-    from xyz_bale import Client, events
+    from xyzbale import Client, events
 
     # ساخت کلاینت (اتصال خودکار از فایرفاکس یا نام سشن دلخواه)
     app = Client.from_firefox()
@@ -68,7 +71,7 @@
     @app.on(events.NewMessage(pattern=r"^/start", incoming=True))
     async def on_start(event: events.NewMessage):
         print(f"پیام جدید از {event.from_user.first_name}: {event.text}")
-        await event.reply("سلام! ربات ایکس‌وای‌زد-بله با موفقیت فعال شد 🚀")
+        await event.reply("سلام! ربات ایکس‌وای‌زد بله با موفقیت فعال شد 🚀")
         await event.react("❤️")
 
     # اجرای مداوم و گوش به زنگ
@@ -78,8 +81,8 @@
 === "سبک پایروگرام (Pyrogram Style)"
 
     ```python
-    from xyz_bale import Client, filters
-    from xyz_bale.types import Message
+    from xyzbale import Client, filters
+    from xyzbale.types import Message
 
     app = Client.from_firefox()
 
@@ -96,7 +99,7 @@
 
 ## 📊 جدول مقایسه XyzBale با روش‌های قدیمی
 
-| قابلیت | XyzBale (ایکس‌وای‌زد-بله) | روش‌های خام و سنتی |
+| قابلیت | XyzBale (ایکس‌وای‌زد بله) | روش‌های خام و سنتی |
 | :--- | :---: | :---: |
 | **سطح سادگی کد** | بسیار بالا (بدون درگیری با پروتکل) | پیچیده و نیازمند دانش Protobuf |
 | **سیستم رویدادها** | کلاس‌های ساختاریافته تلتون (`events.*`) | دیکشنری‌های خام و نامشخص |

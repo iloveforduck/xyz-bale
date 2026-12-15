@@ -5,7 +5,7 @@ from typing import Any
 import pytest
 from google.protobuf.message import Message as ProtobufMessage
 
-from xyz_bale_core import RECOVERED_METHODS, RECOVERED_RPCS, Client, RecoveredAPI
+from xyzbale_core import RECOVERED_METHODS, RECOVERED_RPCS, Client, RecoveredAPI
 
 
 class FakeTypedClient:

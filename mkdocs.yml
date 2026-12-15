@@ -81,6 +81,7 @@ nav:
   - شروع کار:
     - معرفی و معماری: index.md
     - نصب و احراز هویت: installation.md
+    - موتور Bot API رسمی (BotApiClient): bot_api.md
     - ساخت ربات و سیستم رویدادها: bot_development.md
     - ماشین وضعیت و فرم‌ها (FSM): fsm.md
     - مدیریت خطاها و استثناها: errors.md

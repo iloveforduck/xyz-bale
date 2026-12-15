@@ -145,7 +145,7 @@ reconnect، TURN، subscription و media negotiation مدیریت می‌کند.
 connection = await client.join_group_call_rtc(call_id, "My client")
 print(connection.permissions.can_publish)
 
-room = await connection.connect()  # نیازمند xyz-bale[voice]
+room = await connection.connect()  # نیازمند xyzbale[voice]
 # publish/subscribe با API رسمی livekit.rtc
 
 await room.disconnect()
@@ -155,7 +155,7 @@ await client.leave_group_call(call_id)
 برای تحلیل URL ثبت‌شده بدون چاپ secret:
 
 ```python
-from xyz_bale import parse_call_wss_url
+from xyzbale import parse_call_wss_url
 
 connection = parse_call_wss_url(captured_url)
 print(connection)  # token، room، subject و protobuf را نمایش نمی‌دهد

@@ -6,8 +6,8 @@ from typing import Any
 
 import pytest
 
-from xyz_bale import Client, events
-from xyz_bale_core.types import (
+from xyzbale import Client, events
+from xyzbale_core.types import (
     Chat,
     Message,
     MessageButton,

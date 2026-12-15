@@ -9,8 +9,8 @@ from typing import Any
 
 from google.protobuf.descriptor import FieldDescriptor
 
-from xyz_bale_core.methods import METHODS
-from xyz_bale_core.recovered_methods import RECOVERED_METHODS
+from xyzbale_core.methods import METHODS
+from xyzbale_core.recovered_methods import RECOVERED_METHODS
 
 BUNDLED_METHODS = {**METHODS, **RECOVERED_METHODS}
 
@@ -136,7 +136,7 @@ def compare(audit: dict[str, Any]) -> dict[str, Any]:
         )
 
     return {
-        "format": "xyz-bale-official-web-diff",
+        "format": "xyzbale-official-web-diff",
         "format_version": 1,
         "official_releases": audit.get("releases", []),
         "counts": {

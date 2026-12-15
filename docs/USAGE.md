@@ -3,7 +3,7 @@
 ## نصب
 
 ```bash
-python -m pip install --upgrade xyz-bale
+python -m pip install --upgrade xyzbale
 ```
 
 ## ورود و راه‌اندازی
@@ -12,7 +12,7 @@ python -m pip install --upgrade xyz-bale
 اگر در مرورگر فایرفاکس (یا سایر مرورگرها) به وب بله (`web.bale.ai`) لاگین هستید، XyzBale می‌تواند بدون درخواست شماره تلفن و کد تایید، سشن فعال شما را به شکل خودکار تشخیص داده و بخواند:
 
 ```python
-from xyz_bale import Client
+from xyzbale import Client
 
 # تشخیص هوشمند و خودکار مرورگر (پشتیبانی از Firefox، Snap، Flatpak و پروفایل‌های سفارشی)
 app = Client.from_browser("auto")
@@ -27,7 +27,7 @@ app.run_forever()
 در صورت اجرای عادی، شماره تلفن و کد ورود در ترمینال پرسیده شده و سشن برای دفعات بعدی ذخیره می‌شود:
 
 ```python
-from xyz_bale import Client
+from xyzbale import Client
 
 app = Client("my_account")
 app.run_forever()
@@ -86,7 +86,7 @@ text = message.to_json()  # یا as_json()
 برای پاسخ protobuf یا ساختارهای تو در تو از توابع عمومی استفاده کنید:
 
 ```python
-from xyz_bale import model_to_dict, model_to_json
+from xyzbale import model_to_dict, model_to_json
 
 print(model_to_json(groups))
 payload = model_to_dict({"message": message, "groups": groups})
@@ -100,6 +100,6 @@ payload = model_to_dict({"message": message, "groups": groups})
 
 پوشهٔ `sessions` را در GitHub قرار ندهید.
 
-مخزن پروژه: [github.com/iloveforduck/xyz-bale](https://github.com/iloveforduck/xyz-bale)
+مخزن پروژه: [github.com/YOURUSER/xyzbale](https://github.com/YOURUSER/xyzbale)
 
-صفحهٔ نصب: [pypi.org/project/xyz-bale](https://pypi.org/project/xyz-bale/)
+صفحهٔ نصب: [pypi.org/project/xyzbale](https://pypi.org/project/xyzbale/)

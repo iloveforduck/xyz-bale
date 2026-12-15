@@ -3,9 +3,9 @@ from __future__ import annotations
 import httpx
 import pytest
 
-from xyz_bale_core.errors import BaleRpcError, RpcStatus
-from xyz_bale_core.proto import decode_message, encode_message
-from xyz_bale_core.transports.grpc import GrpcTransport
+from xyzbale_core.errors import BaleRpcError, RpcStatus
+from xyzbale_core.proto import decode_message, encode_message
+from xyzbale_core.transports.grpc import GrpcTransport
 
 
 def grpc_frame(payload: bytes) -> bytes:

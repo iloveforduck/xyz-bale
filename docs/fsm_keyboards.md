@@ -9,8 +9,8 @@
 کلیدهای شیشه‌ای زیر پیام قرار می‌گیرند و برای باز کردن لینک‌ها یا ارسال داده‌های بازگشتی (`callback_data`) کاربرد دارند:
 
 ```python
-from xyz_bale import Client, events, filters
-from xyz_bale.keyboards import InlineKeyboardButton, InlineKeyboardMarkup
+from xyzbale import Client, events, filters
+from xyzbale.keyboards import InlineKeyboardButton, InlineKeyboardMarkup
 
 app = Client.from_browser("auto")
 
@@ -22,7 +22,7 @@ def build_main_inline_keyboard() -> InlineKeyboardMarkup:
         .row(
             InlineKeyboardButton(
                 text="🌐 سایت مستندات",
-                url="https://YOURUSER.github.io/xyz-bale/",
+                url="https://YOURUSER.github.io/xyzbale/",
             ),
             InlineKeyboardButton(
                 text="⚡ استعلام حساب",
@@ -55,7 +55,7 @@ async def handle_panel_command(event: events.NewMessage) -> None:
 این دکمه‌ها در پایین صفحه جایگزین صفحه کلید دستگاه می‌شوند:
 
 ```python
-from xyz_bale.keyboards import (
+from xyzbale.keyboards import (
     KeyboardButton,
     ReplyKeyboardMarkup,
     ReplyKeyboardRemove,
@@ -103,8 +103,8 @@ async def handle_cancel(event: events.NewMessage) -> None:
 سیستم FSM توکار برای نگهداری مقادیر موقت کاربران بدون تداخل پیام‌ها طراحی شده است:
 
 ```python
-from xyz_bale import Client, events, filters
-from xyz_bale.fsm import State, StatesGroup
+from xyzbale import Client, events, filters
+from xyzbale.fsm import State, StatesGroup
 
 app = Client.from_browser("auto")
 

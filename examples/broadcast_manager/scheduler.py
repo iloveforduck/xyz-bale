@@ -7,7 +7,7 @@ from collections.abc import Awaitable, Callable, Mapping
 from datetime import datetime, timedelta
 from typing import Any, TypeVar
 
-from xyz_bale import BaleRpcError, Client
+from xyzbale import BaleRpcError, Client
 
 try:
     from .settings import SettingsStore

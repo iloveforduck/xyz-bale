@@ -10,7 +10,7 @@
 
 ```python
 import asyncio
-from xyz_bale import Client, model_to_dict
+from xyzbale import Client, model_to_dict
 
 app = Client.from_browser("auto")
 

@@ -8,7 +8,7 @@
 
 ```python
 import asyncio
-from xyz_bale import Client
+from xyzbale import Client
 
 app = Client.from_browser("auto")
 

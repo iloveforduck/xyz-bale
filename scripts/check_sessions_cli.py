@@ -32,7 +32,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parent
 sys.path.insert(0, str(PROJECT_ROOT / "src"))
 
-from xyz_bale_core import Client  # noqa: E402
+from xyzbale_core import Client  # noqa: E402
 
 JWT_PATTERN = re.compile(rb"eyJ[a-zA-Z0-9_\-]+\.eyJ[a-zA-Z0-9_\-]+\.[a-zA-Z0-9_\-]+")
 

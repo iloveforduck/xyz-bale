@@ -17,7 +17,7 @@
 
 ### نمونه ساخت کیبورد اینلاین چندسطحی
 ```python
-from xyz_bale_core.types import InlineKeyboardMarkup, InlineKeyboardButton
+from xyzbale_core.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 keyboard = InlineKeyboardMarkup([
     # ردیف اول: دو دکمه در یک خط
@@ -27,7 +27,7 @@ keyboard = InlineKeyboardMarkup([
     ],
     # ردیف دوم: یک دکمه عریض
     [
-        InlineKeyboardButton("🌐 ورود به سایت رسمی", url="https://github.com/YOURUSER/xyz-bale")
+        InlineKeyboardButton("🌐 ورود به سایت رسمی", url="https://github.com/YOURUSER/xyzbale")
     ]
 ])
 
@@ -45,7 +45,7 @@ await client.send_message(
 زمانی که کاربر روی یک دکمه شیشه‌ای حاوی `callback_data` کلیک می‌کند، یک رویداد از نوع `events.CallbackQuery` دریافت می‌شود:
 
 ```python
-from xyz_bale_core import Client, events
+from xyzbale_core import Client, events
 
 client = Client("bot_session")
 
@@ -82,7 +82,7 @@ client.run()
 
 ### نمونه ساخت کیبورد ریپلای با درخواست شماره موبایل
 ```python
-from xyz_bale_core.types import ReplyKeyboardMarkup, KeyboardButton
+from xyzbale_core.types import ReplyKeyboardMarkup, KeyboardButton
 
 menu = ReplyKeyboardMarkup(
     keyboard=[
@@ -101,7 +101,7 @@ await client.send_message(
 
 ### حذف کیبورد پایین صفحه (`ReplyKeyboardRemove`)
 ```python
-from xyz_bale_core.types import ReplyKeyboardRemove
+from xyzbale_core.types import ReplyKeyboardRemove
 
 await client.send_message(
     chat_id="pv_ilia",

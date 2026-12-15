@@ -4,10 +4,10 @@ import asyncio
 
 import pytest
 
-from xyz_bale_core.errors import BaleRpcError
-from xyz_bale_core.proto import decode_message, encode_message
-from xyz_bale_core.protocol import ProtocolRecorder
-from xyz_bale_core.transports.websocket import WebSocketTransport
+from xyzbale_core.errors import BaleRpcError
+from xyzbale_core.proto import decode_message, encode_message
+from xyzbale_core.protocol import ProtocolRecorder
+from xyzbale_core.transports.websocket import WebSocketTransport
 
 
 class FakeSocket:

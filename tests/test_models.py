@@ -1,6 +1,6 @@
 import json
 
-from xyz_bale_core import (
+from xyzbale_core import (
     Chat,
     ChatType,
     GiftPacket,
@@ -9,7 +9,7 @@ from xyz_bale_core import (
     model_to_dict,
     model_to_json,
 )
-from xyz_bale_core.proto import request_pb2
+from xyzbale_core.proto import request_pb2
 
 
 def test_models_are_easy_to_print_as_dict_and_json() -> None:
@@ -58,7 +58,7 @@ def test_proto_messages_can_be_printed_as_json() -> None:
 
 
 def test_peer_and_chat_id_conversions() -> None:
-    from xyz_bale_core import (
+    from xyzbale_core import (
         Client,
         chat_id_to_peer_id,
         chat_type_to_peer_type,
@@ -101,7 +101,7 @@ def test_peer_and_chat_id_conversions() -> None:
 
 
 def test_toggle_chat_id_and_telegram_formats() -> None:
-    from xyz_bale_core import (
+    from xyzbale_core import (
         Client,
         chat_id_to_peer_id,
         parse_chat_id,
@@ -144,7 +144,7 @@ def test_toggle_chat_id_and_telegram_formats() -> None:
 
 
 def test_bale_formatting_helpers() -> None:
-    from xyz_bale_core import (
+    from xyzbale_core import (
         bold,
         code,
         code_block,
@@ -154,13 +154,13 @@ def test_bale_formatting_helpers() -> None:
         pre,
         spoiler,
     )
-    from xyz_bale_core.models import MessageEntity, MessageEntityType
+    from xyzbale_core.models import MessageEntity, MessageEntityType
 
     assert bold("سلام") == "*سلام*"
     assert italic("متن") == "_متن_"
     assert link("بله", "https://bale.ai") == "[بله](https://bale.ai)"
     assert spoiler("متن", "توضیح") == "```[متن]توضیح```"
-    assert code("pip install xyz-bale") == "`pip install xyz-bale`"
+    assert code("pip install xyzbale") == "`pip install xyzbale`"
     assert pre("hello\nworld") == "```\nhello\nworld\n```"
     assert code_block("print('hi')", language="python") == "```python\nprint('hi')\n```"
     assert escape_markdown("*hello*") == r"\*hello\*"

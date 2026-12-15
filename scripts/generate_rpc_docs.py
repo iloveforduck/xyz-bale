@@ -8,8 +8,8 @@ from typing import Any
 
 from google.protobuf.descriptor import FieldDescriptor
 
-from xyz_bale_core.methods import METHODS
-from xyz_bale_core.recovered_methods import RECOVERED_METHODS
+from xyzbale_core.methods import METHODS
+from xyzbale_core.recovered_methods import RECOVERED_METHODS
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_FA = ROOT / "docs" / "rpc-reference.md"
@@ -58,7 +58,6 @@ _STRINGS = {
         "cols": "| Method | Input | Output | Source |",
     },
 }
-_SOURCE_LABEL = {"fa": {"bundled": "bundled", "web 5.5.1": "web 5.5.1"}, "en": {"bundled": "bundled", "web 5.5.1": "web 5.5.1"}}
 
 
 def _render(lang: str, grouped: dict[str, list[tuple[str, Any, Any, str]]]) -> str:

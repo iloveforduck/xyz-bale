@@ -24,7 +24,7 @@
 
 ```python
 import asyncio
-from xyz_bale_core import Client
+from xyzbale_core import Client
 
 async def run_bot(name: str):
     async with Client(name) as client:

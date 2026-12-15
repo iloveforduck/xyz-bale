@@ -1,5 +1,5 @@
 {
-  "format": "xyz-bale-official-web-diff",
+  "format": "xyzbale-official-web-diff",
   "format_version": 1,
   "official_releases": [
     "web@5.5.1+169491"

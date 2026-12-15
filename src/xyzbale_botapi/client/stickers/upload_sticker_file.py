@@ -1,0 +1,16 @@
+from typing import Union, BinaryIO
+
+import xyzbale_botapi
+from ...objects import InputMedia, resolve_media
+
+
+class UploadStickerFile:
+
+    async def upload_sticker_file(
+            self: "xyzbale_botapi.Client",
+            user_id: Union[int, str],
+            sticker: Union[str, bytes, BinaryIO, InputMedia]
+    ) -> str:
+        user_id = await self.resolve_chat_id(user_id)
+        sticker = resolve_media(sticker)
+        return await self.auto_execute("uploadStickerFile", locals())

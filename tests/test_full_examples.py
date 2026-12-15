@@ -16,7 +16,7 @@ from examples.broadcast_manager.scheduler import (
 )
 from examples.broadcast_manager.settings import SettingsStore
 from examples.voice_player.player import VoicePlayer, unwrap
-from xyz_bale import BaleRpcError
+from xyzbale import BaleRpcError
 
 
 class FakeBroadcastClient:

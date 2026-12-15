@@ -10,7 +10,7 @@
 
 ```python
 import asyncio
-from xyz_bale import Client, events
+from xyzbale import Client, events
 
 app = Client.from_browser("auto")
 
@@ -43,7 +43,7 @@ if __name__ == "__main__":
 
 ```python
 from pathlib import Path
-from xyz_bale import Client
+from xyzbale import Client
 
 app = Client.from_browser("auto")
 

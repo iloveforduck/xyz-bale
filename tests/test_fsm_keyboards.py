@@ -1,7 +1,7 @@
 import pytest
 
-from xyz_bale_core.fsm import FSMContext, MemoryStorage, State, StatesGroup
-from xyz_bale_core.keyboards import (
+from xyzbale_core.fsm import FSMContext, MemoryStorage, State, StatesGroup
+from xyzbale_core.keyboards import (
     InlineKeyboardButton,
     InlineKeyboardMarkup,
     KeyboardButton,

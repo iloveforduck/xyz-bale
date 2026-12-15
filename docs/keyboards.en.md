@@ -17,7 +17,7 @@ The Bale messenger supports both standard keyboard types:
 
 ### Building a multi-row inline keyboard
 ```python
-from xyz_bale_core.types import InlineKeyboardMarkup, InlineKeyboardButton
+from xyzbale_core.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 keyboard = InlineKeyboardMarkup([
     # row 1: two buttons side by side
@@ -27,7 +27,7 @@ keyboard = InlineKeyboardMarkup([
     ],
     # row 2: one wide button
     [
-        InlineKeyboardButton("🌐 Visit our site", url="https://github.com/YOURUSER/xyz-bale")
+        InlineKeyboardButton("🌐 Visit our site", url="https://github.com/YOURUSER/xyzbale")
     ]
 ])
 
@@ -45,7 +45,7 @@ await client.send_message(
 When a user taps an inline button carrying `callback_data`, an `events.CallbackQuery` event is received:
 
 ```python
-from xyz_bale_core import Client, events
+from xyzbale_core import Client, events
 
 client = Client("bot_session")
 
@@ -82,7 +82,7 @@ client.run()
 
 ### Example: a reply keyboard requesting a phone number
 ```python
-from xyz_bale_core.types import ReplyKeyboardMarkup, KeyboardButton
+from xyzbale_core.types import ReplyKeyboardMarkup, KeyboardButton
 
 menu = ReplyKeyboardMarkup(
     keyboard=[
@@ -101,7 +101,7 @@ await client.send_message(
 
 ### Removing the bottom keyboard (`ReplyKeyboardRemove`)
 ```python
-from xyz_bale_core.types import ReplyKeyboardRemove
+from xyzbale_core.types import ReplyKeyboardRemove
 
 await client.send_message(
     chat_id="pv_ilia",

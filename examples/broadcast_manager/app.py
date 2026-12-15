@@ -5,7 +5,7 @@ import contextlib
 import re
 from typing import Any
 
-from xyz_bale import BaleRpcError, Client, Message, filters
+from xyzbale import BaleRpcError, Client, Message, filters
 
 try:
     from .scheduler import BroadcastScheduler, as_positive_int, parse_time

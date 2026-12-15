@@ -1,0 +1,16 @@
+from typing import Union
+
+import xyzbale_botapi
+from ...objects import ChatMember
+
+
+class GetChatMember:
+
+    async def get_chat_member(
+            self: "xyzbale_botapi.Client",
+            chat_id: Union[int, str],
+            user_id: Union[int, str]
+    ) -> ChatMember:
+        chat_id = await self.resolve_chat_id(chat_id)
+        user_id = await self.resolve_chat_id(user_id)
+        return await self.auto_execute("getChatMember", locals())

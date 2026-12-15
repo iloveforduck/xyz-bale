@@ -1,6 +1,6 @@
 """نمایش اطلاعات و اعضای یک گروه."""
 
-from xyz_bale import Client
+from xyzbale import Client
 
 app = Client("my_account")
 GROUP_ID = "12345|2"  # شناسهٔ گروه خودتان

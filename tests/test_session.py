@@ -4,8 +4,8 @@ import os
 
 import pytest
 
-from xyz_bale_core.errors import AuthenticationError
-from xyz_bale_core.session import Session, SessionStorage
+from xyzbale_core.errors import AuthenticationError
+from xyzbale_core.session import Session, SessionStorage
 
 
 def test_session_round_trip() -> None:

@@ -233,7 +233,7 @@ async def message_handler(event):
 ## `InlineKeyboardMarkup`
 کیبورد شیشه‌ای که زیر پیام قرار می‌گیرد:
 ```python
-from xyz_bale_core.types import InlineKeyboardMarkup, InlineKeyboardButton
+from xyzbale_core.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 markup = InlineKeyboardMarkup([
     [InlineKeyboardButton(text="باز کردن وب‌سایت 🌐", url="https://ble.ir")],
@@ -246,7 +246,7 @@ markup = InlineKeyboardMarkup([
 ## `ReplyKeyboardMarkup`
 کیبورد سفارشی که جایگزین کیبورد اصلی گوشی در پایین صفحه می‌شود:
 ```python
-from xyz_bale_core.types import ReplyKeyboardMarkup, KeyboardButton
+from xyzbale_core.types import ReplyKeyboardMarkup, KeyboardButton
 
 menu = ReplyKeyboardMarkup(
     keyboard=[

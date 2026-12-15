@@ -9,7 +9,7 @@
 پیام‌های ارسالی کاربران در پی‌وی را دریافت کرده و به ادمین فوروارد می‌کند؛ پاسخ‌های ادمین نیز مستقیماً به کاربر ریپلای می‌شود.
 
 ```python
-from xyz_bale import Client, events
+from xyzbale import Client, events
 
 app = Client.from_firefox()
 ADMIN_ID = "2065995342|1"  # شناسه ادمین
@@ -38,7 +38,7 @@ app.run()
 حذف پیام‌های حاوی کلمات غیراخلاقی، لینک‌های ناشناس، و اخراج کاربران متخلف.
 
 ```python
-from xyz_bale import Client, events
+from xyzbale import Client, events
 
 app = Client.from_firefox()
 BAD_WORDS = ["تبلیغات", "عضویت در کانال", "شارژ رایگان"]
@@ -71,7 +71,7 @@ app.run()
 
 ```python
 import os
-from xyz_bale import Client, events
+from xyzbale import Client, events
 
 app = Client.from_firefox()
 SAVE_DIR = "downloads"
@@ -105,9 +105,9 @@ app.run()
 فرم ثبت نام مرحله‌به‌مرحله با ذخیره موقت وضعیت در حافظه:
 
 ```python
-from xyz_bale import Client, filters
-from xyz_bale.fsm import State, StatesGroup
-from xyz_bale.types import Message
+from xyzbale import Client, filters
+from xyzbale.fsm import State, StatesGroup
+from xyzbale.types import Message
 
 app = Client.from_firefox()
 

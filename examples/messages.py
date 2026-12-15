@@ -1,6 +1,6 @@
 """ارسال یک پیام."""
 
-from xyz_bale import Client
+from xyzbale import Client
 
 app = Client("my_account")
 CHAT_ID = "12345|1"  # شناسهٔ گفت‌وگوی خودتان

@@ -17,6 +17,12 @@
 
 ---
 
+!!! info "Two engines, one package (since v0.6.0)"
+    These docs focus on the **superapp engine** (`Client`) — the one with 690+
+    protocol methods, wallet, banking, and voice/video calls. If you want to build
+    an **official Bale bot** with a BotFather token instead, use `BotApiClient`;
+    see [The Official Bot API Engine](bot_api.en.md).
+
 ## 🌟 Highlights
 
 <div class="card-grid">
@@ -59,7 +65,7 @@
 === "Telethon style"
 
     ```python
-    from xyz_bale import Client, events
+    from xyzbale import Client, events
 
     # Create the client (auto-connect from Firefox, or pass a session name)
     app = Client.from_firefox()
@@ -78,8 +84,8 @@
 === "Pyrogram style"
 
     ```python
-    from xyz_bale import Client, filters
-    from xyz_bale.types import Message
+    from xyzbale import Client, filters
+    from xyzbale.types import Message
 
     app = Client.from_firefox()
 

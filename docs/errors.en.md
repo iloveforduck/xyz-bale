@@ -43,8 +43,8 @@ Bale's servers use standard gRPC status codes in their response packets:
 ### Handling client state and server RPC errors
 ```python
 import asyncio
-from xyz_bale_core import Client
-from xyz_bale_core.errors import BaleRpcError, ClientStateError, RpcStatus
+from xyzbale_core import Client
+from xyzbale_core.errors import BaleRpcError, ClientStateError, RpcStatus
 
 async def main():
     async with Client.from_firefox() as client:

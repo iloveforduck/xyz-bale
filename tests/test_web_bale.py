@@ -10,8 +10,8 @@ import os
 
 import pytest
 
-from xyz_bale_core import Client, User
-from xyz_bale_core.proto import response_pb2
+from xyzbale_core import Client, User
+from xyzbale_core.proto import response_pb2
 
 
 @pytest.mark.asyncio

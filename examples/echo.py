@@ -1,6 +1,6 @@
 """پاسخ خودکار به پیام‌های خصوصی."""
 
-from xyz_bale import Client, events, filters
+from xyzbale import Client, events, filters
 
 app = Client("my_account")
 

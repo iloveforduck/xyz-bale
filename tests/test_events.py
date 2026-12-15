@@ -5,8 +5,8 @@ from typing import Any
 
 import pytest
 
-from xyz_bale import Client, events, filters
-from xyz_bale_core.proto import struct_pb2
+from xyzbale import Client, events, filters
+from xyzbale_core.proto import struct_pb2
 
 
 class DummyGrpc:
@@ -156,8 +156,8 @@ async def test_compact_unknown_update_is_decoded_with_complete_proto(tmp_path) -
     assert event.payload["decoded"] == {"uid": 42, "typingType": 3}
 
 
-def test_xyz_bale_is_public_import() -> None:
-    assert Client.__module__ == "xyz_bale_core.client"
+def test_xyzbale_is_the_public_import() -> None:
+    assert Client.__module__ == "xyzbale_core.client"
     assert events.NewMessage.__name__ == "NewMessage"
 
 

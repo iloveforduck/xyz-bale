@@ -61,7 +61,7 @@ if wallet_info.wallet:
 
 ##### Code Example
 ```python
-from xyz_bale_core.enums import GivingType
+from xyzbale_core.enums import GivingType
 
 # ارسال پاکت هدیه ۱۰۰ هزار تومانی به ۵ نفر با مبالغ شانسی!
 await client.send_gift(

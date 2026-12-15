@@ -1,0 +1,17 @@
+from typing import Union
+
+import xyzbale_botapi
+from ...objects import Message
+from xyzbale_botapi import objects
+
+
+class EditMessageReplyMarkup:
+
+    async def edit_message_reply_markup(
+            self: "xyzbale_botapi.Client",
+            chat_id: Union[int, str],
+            message_id: int,
+            reply_markup: "objects.ReplyMarkup"
+    ) -> Message:
+        chat_id = await self.resolve_chat_id(chat_id)
+        return await self.auto_execute("editMessageReplyMarkup", locals())

@@ -1,17 +1,17 @@
-# ⚡ XyzBale (ایکس‌وای‌زد-بله)
+# ⚡ XyzBale (ایکس‌وای‌زد بله)
 
 > **فریم‌ورک فوق‌سریع، ناهمگام (Async) و مدرن پایتون برای پیام‌رسان و سوپراپ بله**  
 > *Next-Generation High-Performance Async Python Framework for Bale Messenger & SuperApp*
 
-[![PyPI version](https://img.shields.io/badge/pypi-v0.5.0-0088cc.svg?logo=pypi&logoColor=white)](https://pypi.org/project/xyz-bale/)
-[![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-0088cc.svg)](https://iloveforduck.github.io/xyz-bale/)
+[![PyPI version](https://img.shields.io/badge/pypi-v0.5.0-0088cc.svg?logo=pypi&logoColor=white)](https://pypi.org/project/xyzbale/)
+[![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-0088cc.svg)](https://YOURUSER.github.io/xyzbale/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg?logo=python&logoColor=white)](https://www.python.org/downloads/)
-[![Syntax](https://img.shields.io/badge/syntax-Telethon%20%26%20Pyrogram-blueviolet.svg)](https://github.com/iloveforduck/xyz-bale)
-[![Zero RPC](https://img.shields.io/badge/API-Zero--RPC%20Pure%20Python-success.svg)](https://github.com/iloveforduck/xyz-bale)
+[![Syntax](https://img.shields.io/badge/syntax-Telethon%20%26%20Pyrogram-blueviolet.svg)](https://github.com/YOURUSER/xyzbale)
+[![Zero RPC](https://img.shields.io/badge/API-Zero--RPC%20Pure%20Python-success.svg)](https://github.com/YOURUSER/xyzbale)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 📚 **وب‌سایت مستندات آنلاین و راهنمای کامل:**  
-👉 **[https://iloveforduck.github.io/xyz-bale/](https://iloveforduck.github.io/xyz-bale/)**
+👉 **[https://YOURUSER.github.io/xyzbale/](https://YOURUSER.github.io/xyzbale/)**
 
 ---
 
@@ -33,17 +33,12 @@
 ## 📦 نصب
 
 ```bash
-pip install xyz-bale
-```
-##  📦 نصب ویس کیت
-
-```bash
-pip install xyz-bale "voice"
+pip install xyzbale
 ```
 
 یا نصب آخرین نسخه مستقیم از سورس مخزن:
 ```bash
-pip install git+https://github.com/YOURUSER/xyz-bale.git
+pip install git+https://github.com/YOURUSER/xyzbale.git
 ```
 
 ---
@@ -54,7 +49,7 @@ pip install git+https://github.com/YOURUSER/xyz-bale.git
 
 ```python
 import asyncio
-from xyz_bale import Client
+from xyzbale import Client
 
 async def main():
     # اتصال مستقیم به سشن فعال در فایرفاکس شما
@@ -65,7 +60,7 @@ async def main():
         print(f"Logged in as: {me.full_name} (@{me.username})")
 
         # ارسال پیام به چت شخصی (Saved Messages)
-        msg = await app.send_message(f"{me.id}|1", "سلام از ایکس‌وای‌زد-بله 🚀")
+        msg = await app.send_message(f"{me.id}|1", "سلام از ایکس‌وای‌زد بله 🚀")
         print(f"پیام ارسال شد با شناسه: {msg.id}")
 
         # ویرایش پیام
@@ -81,7 +76,7 @@ if __name__ == "__main__":
 ### ۲. ساخت ربات پاسخ‌گو به سبک تلتون (Telethon-Style Events)
 
 ```python
-from xyz_bale import Client, events
+from xyzbale import Client, events
 
 app = Client("my_bot")
 
@@ -92,7 +87,7 @@ async def start_handler(event: events.NewMessage):
     print(event)
 
     # پاسخ مستقیم و ارسال ری‌اکشن
-    await event.reply(f"درود {event.from_user.first_name}! ربات ایکس‌وای‌زد-بله آماده است ⚡")
+    await event.reply(f"درود {event.from_user.first_name}! ربات ایکس‌وای‌زد بله آماده است ⚡")
     await event.react("❤️")
 
 # دریافت دستور پینگ
@@ -110,7 +105,7 @@ app.run()
 
 ```python
 import asyncio
-from xyz_bale import Client
+from xyzbale import Client
 
 async def main():
     async with Client.from_firefox() as app:
@@ -131,14 +126,14 @@ asyncio.run(main())
 
 ```python
 import asyncio
-from xyz_bale import Client
-from xyz_bale.keyboards import InlineKeyboardButton, InlineKeyboardMarkup
+from xyzbale import Client
+from xyzbale.keyboards import InlineKeyboardButton, InlineKeyboardMarkup
 
 async def main():
     async with Client.from_firefox() as app:
         # ساخت کیبورد شیشه‌ای
         keyboard = InlineKeyboardMarkup().add(
-            InlineKeyboardButton("🌐 وب‌سایت مستندات", url="https://YOURUSER.github.io/xyz-bale/"),
+            InlineKeyboardButton("🌐 وب‌سایت مستندات", url="https://YOURUSER.github.io/xyzbale/"),
             InlineKeyboardButton("⚡ پشتیبانی", callback_data="support_click"),
         )
 
@@ -154,7 +149,7 @@ asyncio.run(main())
 
 ```python
 import asyncio
-from xyz_bale import Client
+from xyzbale import Client
 
 async def login_flow():
     # ساخت کلاینت با نام نشست دلخواه (ذخیره امن در sessions/my_account.session)
@@ -175,7 +170,7 @@ asyncio.run(login_flow())
 ```
 new library for bale/
 ├── src/
-│   └── xyz_bale_core/ (و xyz_bale/)
+│   └── xyzbale_core/ (و xyzbale/)
 │       ├── types/                  # تایپ‌های سطح بالا همراه با متدهای متصل (Active Record)
 │       │   ├── user.py             # User با متدهای .send_message()، .block()، .unblock()
 │       │   ├── chat.py             # Chat با متدهای .send_message()، .send_photo()، .leave()
@@ -196,7 +191,38 @@ new library for bale/
 
 ---
 
+## 🔀 دو موتور در یک پکیج (v0.6.0)
+
+از نسخه‌ی ۰.۶.۰، `xyzbale` دو موتور کاملاً مستقل رو، بعد از تست هم‌زیستی امن (بدون تداخل protobuf)، در یک پکیج کنار هم جمع کرده:
+
+| | `xyzbale.Client` (بدون تغییر) | `xyzbale.BotApiClient` (جدید) |
+|---|---|---|
+| **منشأ** | fork از [`balenova`](https://github.com/iliasync/balenova) | وندور شده از [`Balethon`](https://github.com/Balethon/Balethon) |
+| **نوع اتصال** | سشن واقعی کاربر (Firefox/Chromium/شماره تلفن) | توکن بات رسمی (BotFather) **یا** شماره تلفن (userbot سبک‌تر خود Balethon) |
+| **قابلیت‌ها** | ۶۹۰+ متد RPC، کیف‌پول، بانکداری، پاکت هدیه، تماس صوتی/تصویری LiveKit، FSM، کیبورد، سینتکس دوگانه Telethon/Pyrogram | پرداخت، استیکر، لینک دعوت، دستورات بات، وبهوک/polling — API رسمی بله |
+| **مثال ساخت** | `Client.from_firefox()` یا `Client("+98912...")` | `BotApiClient("TOKEN")` یا `BotApiClient("+98912...")` |
+
+```python
+# موتور سوپراپ (بدون تغییر نسبت به قبل)
+from xyzbale import Client, events
+app = Client.from_firefox()
+
+# موتور Bot API رسمی (جدید)
+from xyzbale import BotApiClient
+bot = BotApiClient("TOKEN_FROM_BOTFATHER")
+
+@bot.on_message()
+async def greet(message):
+    await message.reply("Hello from the official Bot API!")
+
+bot.run()
+```
+
+⚠️ **چرا یک `Client` هوشمند که خودش تشخیص بده نساختم:** هر دو موتور از یه شکل مشابه رشته (`digits:rest`) برای credential استفاده می‌کنن (توکن بات در مقابل `user_id:jwt` سشن سوپراپ) — تشخیص خودکار می‌تونست بی‌سروصدا موتور اشتباه رو برگردونه. به‌جاش صریح انتخاب کن: `Client` یا `BotApiClient`.
+
 ## 🛡️ لایسنس (License)
 
 این پروژه تحت مجوز معتبر **MIT License** به صورت متن‌باز منتشر شده است.
 
+> **منشأ پروژه:** `xyzbale` ترکیبی از دو پروژه‌ی متن‌باز MIT است: [`balenova`](https://github.com/iliasync/balenova) (موتور سوپراپ) و [`Balethon`](https://github.com/Balethon/Balethon) (موتور Bot API رسمی). هر دو نوتیس کپی‌رایت اصلی در فایل `NOTICE.md` حفظ شده‌اند، همان‌طور که MIT الزام می‌کند.
+> **Project origin:** `xyzbale` combines two MIT-licensed open-source projects: [`balenova`](https://github.com/iliasync/balenova) (the superapp engine) and [`Balethon`](https://github.com/Balethon/Balethon) (the official Bot API engine). Both original copyright notices are preserved in `NOTICE.md`, as required by the MIT license.

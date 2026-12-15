@@ -4,9 +4,9 @@ from typing import Any
 
 import pytest
 
-from xyz_bale_core import BaleRpcError, Client, GivingType, Message, Session, filters
-from xyz_bale_core.models import Chat, ChatType, User
-from xyz_bale_core.proto import decode_message, encode_message
+from xyzbale_core import BaleRpcError, Client, GivingType, Message, Session, filters
+from xyzbale_core.models import Chat, ChatType, User
+from xyzbale_core.proto import decode_message, encode_message
 
 
 class FakeGrpc:
@@ -640,7 +640,7 @@ async def test_send_call_fanoos_event_builds_typed_value_items(tmp_path) -> None
     client.invoke_protobuf = invoke_protobuf  # type: ignore[method-assign]
 
     result = await client.send_call_fanoos_event(
-        "xyz_bale_protocol_smoke",
+        "xyzbale_protocol_smoke",
         {
             "source": "tests",
             "successful": True,
@@ -655,7 +655,7 @@ async def test_send_call_fanoos_event_builds_typed_value_items(tmp_path) -> None
     assert captured["service"] == "bale.meet.v1.Meet"
     assert captured["method"] == "SendFanoosEvent"
     request = captured["request"]
-    assert request.eventName == "xyz_bale_protocol_smoke"
+    assert request.eventName == "xyzbale_protocol_smoke"
     assert request.date == 1_725_000_000_123
     values = {item.key: item.value for item in request.items.items}
     assert values["source"].stringValue == "tests"

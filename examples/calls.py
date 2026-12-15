@@ -1,6 +1,6 @@
 """نمایش تماس‌های اخیر."""
 
-from xyz_bale import Client
+from xyzbale import Client
 
 app = Client("my_account")
 

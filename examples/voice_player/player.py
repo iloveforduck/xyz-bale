@@ -4,7 +4,7 @@ import asyncio
 import contextlib
 from typing import Any
 
-from xyz_bale import Client, call_rtc_connection_from_group_call
+from xyzbale import Client, call_rtc_connection_from_group_call
 
 
 class VoicePlayer:
@@ -243,6 +243,6 @@ def load_livekit() -> Any:
         from livekit import rtc
     except ImportError as error:
         raise RuntimeError(
-            "ابتدا pip install 'xyz-bale[voice]' را اجرا کنید"
+            "ابتدا pip install 'xyzbale[voice]' را اجرا کنید"
         ) from error
     return rtc

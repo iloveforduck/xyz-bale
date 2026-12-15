@@ -10,10 +10,10 @@
 
 ```bash
 # نصب با pip
-pip install xyz-bale
+pip install xyzbale
 
 # یا نصب با uv (بسیار سریع)
-uv pip install xyz-bale
+uv pip install xyzbale
 ```
 
 ---
@@ -27,7 +27,7 @@ uv pip install xyz-bale
 
 ```python
 import asyncio
-from xyz_bale_core import Client
+from xyzbale_core import Client
 
 async def main():
     async with Client("my_account") as client:
@@ -44,7 +44,7 @@ asyncio.run(main())
 
 ```python
 import asyncio
-from xyz_bale_core import Client
+from xyzbale_core import Client
 
 async def main():
     # سشن را مستقیماً و خودکار از کوکی مرورگر فایرفاکس استخراج می‌کند:
@@ -61,7 +61,7 @@ asyncio.run(main())
 اگر توکن دسترسی بله (`access_token`) یا نشست ذخیره‌شده را از قبل در دست دارید:
 
 ```python
-from xyz_bale_core import Client
+from xyzbale_core import Client
 
 # اتصال از طریق توکن JWT وب
 client = Client.from_jwt("YOUR_JWT_ACCESS_TOKEN", user_id=2065995342)
@@ -88,7 +88,7 @@ async with Client("my_bot") as client:
 برای ربات‌هایی که باید به صورت دائمی (۲۴/۷) گوش‌به‌زنگ رویدادها و آپدیت‌ها باشند:
 
 ```python
-from xyz_bale_core import Client, events
+from xyzbale_core import Client, events
 
 client = Client("bot_session")
 

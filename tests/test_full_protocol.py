@@ -3,12 +3,12 @@ from __future__ import annotations
 import pytest
 from google.protobuf.message import Message as ProtobufMessage
 
-from xyz_bale_core import METHODS as PUBLIC_METHODS
-from xyz_bale_core import BaleClient, BaleRpcError, Client, RpcStatus, pb
-from xyz_bale_core.api import ProtocolAPI
-from xyz_bale_core.methods import METHODS
-from xyz_bale_core.proto import request_pb2, response_pb2, struct_pb2
-from xyz_bale_core.services import ALL_RPCS, SERVICE_CLASSES
+from xyzbale_core import METHODS as PUBLIC_METHODS
+from xyzbale_core import BaleClient, BaleRpcError, Client, RpcStatus, pb
+from xyzbale_core.api import ProtocolAPI
+from xyzbale_core.methods import METHODS
+from xyzbale_core.proto import request_pb2, response_pb2, struct_pb2
+from xyzbale_core.services import ALL_RPCS, SERVICE_CLASSES
 
 
 class FakeTypedClient:
@@ -150,7 +150,7 @@ async def test_newly_recovered_web_rpcs_build_typed_requests() -> None:
     await api.fanoos.SendBatch(
         events=[
             {
-                "eventName": "xyz_bale_test",
+                "eventName": "xyzbale_test",
                 "items": {
                     "items": [
                         {
@@ -168,7 +168,7 @@ async def test_newly_recovered_web_rpcs_build_typed_requests() -> None:
     assert isinstance(client.calls[0][2], request_pb2.WebGetUploadLimitsRequest)
     assert client.calls[1][2].language == 1
     event = client.calls[2][2].events[0]
-    assert event.eventName == "xyz_bale_test"
+    assert event.eventName == "xyzbale_test"
     assert event.items.items[0].key == "source"
 
 
