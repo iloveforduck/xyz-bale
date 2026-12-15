@@ -2,7 +2,7 @@
 
 <img src="./<div align="center">
 
-<img src="./images/xyzrouter.png" width="140" alt="XyzRouter Logo"/>
+<img src="./logo.png" width="140" alt="xyzbale"/>
 " width="140" alt="XyzRouter Logo"/>
 
 
