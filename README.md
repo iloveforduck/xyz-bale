@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="./logo.png" width="140" alt="XyzBale Logo"/>
+<img src="./logo.png" width="180" alt="XyzBale Logo"/>
 
 # ⚡ XyzBale (ایکس‌وای‌زد بله)
 
